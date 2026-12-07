@@ -19,11 +19,11 @@ h2{font-size:1.6rem;margin:1.6em 0 .7em}h3{font-size:1.15rem;margin:1.4em 0 .5em
 .ticker-label{flex:none;color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:.72rem}
 .ticker-viewport{overflow:hidden;flex:1;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
 .ticker-track{display:flex;gap:56px;list-style:none;margin:0;padding:0;width:max-content;animation:tick 90s linear infinite}
-.ticker:hover .ticker-track{animation-play-state:paused}.ticker a{color:var(--muted);text-decoration:none;white-space:nowrap}.ticker a:hover{color:var(--navy);text-decoration:underline}
+@media (hover:hover) and (pointer:fine){.ticker:hover .ticker-track{animation-play-state:paused}}.ticker a{color:var(--muted);text-decoration:none;white-space:nowrap}.ticker a:hover{color:var(--navy);text-decoration:underline}
 .tk-tag{color:var(--navy);font-weight:600;margin-right:4px}
-.tk-new{color:var(--accent);background:rgba(11,122,117,.12);padding:1px 8px;border-radius:999px}
+.ticker li:has(.tk-new) a{color:var(--navy);font-weight:600}.tk-new{color:var(--accent);background:rgba(11,122,117,.12);padding:1px 8px;border-radius:999px}
 @keyframes tick{to{transform:translateX(-50%)}}
-@media (prefers-reduced-motion:reduce){.ticker-track{animation:none;flex-wrap:wrap}}
+@media (prefers-reduced-motion:reduce){.ticker-track{animation-duration:150s}}
 .hero{background:linear-gradient(180deg,#fff 0,#fff 60%,var(--alt) 100%);overflow:hidden}
 .hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding-top:48px;padding-bottom:8px}
 .hero-text{min-width:0}.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.8rem;color:var(--accent);font-weight:700;margin:0}
